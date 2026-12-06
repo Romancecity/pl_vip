@@ -2036,6 +2036,9 @@ https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
 http://cccoooeee.com:80/live/2AVDHSB/DP3YEBK/1020230.ts
 
 #EXTINF:-1 group-title="MOVIES" tvg-logo="https://i.ibb.co.com/7JTW6kcw/j5Hfx-S.png", MNX FHD
+https://ranapkz.site/MAXCDN/play.php?id=373329
+
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://i.ibb.co.com/7JTW6kcw/j5Hfx-S.png", MNX FHD
 http://tv.cloudcdn.me:80/live.ts?channelId=206&uid=10016&deviceMac=00:1A:79:20:6F:F3
 
 #EXTINF:-1 group-title="MOVIES" tvg-logo="https://i.ibb.co.com/7JTW6kcw/j5Hfx-S.png", MNX FHD
@@ -2052,6 +2055,9 @@ http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/152387.ts
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/RT7Y4FKF/MOVIES-NOW.png" group-title="Movies" tvg-name="MOVIES-NOW",MOVIES NOW
 http://tv.cloudcdn.me:80/live.ts?channelId=162&uid=10016&deviceMac=00:1A:79:20:6F:F3
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RT7Y4FKF/MOVIES-NOW.png" group-title="Movies" tvg-name="MOVIES-NOW",MOVIES NOW
+https://ranapkz.site/MAXCDN/play.php?id=373328
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/RT7Y4FKF/MOVIES-NOW.png" group-title="Movies" tvg-name="MOVIES-NOW",MOVIES NOW
 http://27.124.71.27/Movies_Now/index.m3u8
