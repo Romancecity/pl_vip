@@ -2199,6 +2199,9 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 https://tv.futbol-tv.online/stream/gb/sky-sports-cricket.ts
 
 #EXTINF:-1 tvg-name="SKY SPORTS CRICKET HD" tvg-logo="https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png" group-title="SPORTS" ,SKY SPORTS CRICKET HD
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53978
+
+#EXTINF:-1 tvg-name="SKY SPORTS CRICKET HD" tvg-logo="https://i.ibb.co.com/ZRTSsqGS/sky-sports-cricket.png" group-title="SPORTS" ,SKY SPORTS CRICKET HD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=281
 
 
@@ -2399,6 +2402,9 @@ http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/31853/index.m3u8?wmsAuthSign=c2Vydm
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" tvg-name="M+ LaLiga HD",M+ LaLiga HD
 http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/31853/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" tvg-name="M+ LaLiga HD",M+ LaLiga HD
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53916
+
 #EXTINF:-1 tvg-chno="75.10" channel-id="LaLiga TV Hypermotion HD" tvg-name="LaLiga TV Hypermotion HD"  tvg-logo="https://i.ibb.co.com/fzbfbtGB/La-Liga-TV-Hypermotion.png" group-title="Sports", LaLiga TV Hypermotion HD 🇪🇸
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/LALIGA/587349.m3u8
 
@@ -2424,7 +2430,7 @@ https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=286
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=125660
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg" group-title="SPORTS" tvg-name="SKY SPORTS PREMIER LEAGUE",SKY SPORTS PREMIER LEAGUE HD
-
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53986
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/0R2YXqLk/sky-sports.jpg" group-title="SPORTS" tvg-name="SKY SPORTS PREMIER LEAGUE",SKY SPORTS PREMIER LEAGUE HD
 
@@ -2448,7 +2454,7 @@ https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=32489
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=125629
 
 #EXTINF:-1 tvg-name="┃UK┃ SKY SPORTS MIX HEVC FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS" , SKY SPORTS MIX FHD
-
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53983
 
 #EXTINF:-1 tvg-name="┃UK┃ SKY SPORTS MIX HEVC FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS" , SKY SPORTS MIX FHD
 
@@ -3051,14 +3057,25 @@ http://198.195.239.50:8095/nick/index.m3u8
 http://212.5.144.156:8080/nickjr/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/921409bfe77e2e3d32492116bc22fa3e" group-title="Kids" tvg-name="Nick Jr",Nick Jr
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53361
+
+#EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/921409bfe77e2e3d32492116bc22fa3e" group-title="Kids" tvg-name="Nick Jr",Nick Jr
 https://tv.futbol-tv.online/stream/us/nick-jr.ts
+
+#EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/bb2375af2d1ff8666f2c24fbcec3c541" group-title="Kids" tvg-name="Nickelodeon",Nickelodeon
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53360
 
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/bb2375af2d1ff8666f2c24fbcec3c541" group-title="Kids" tvg-name="Nickelodeon",Nickelodeon
 https://tv.futbol-tv.online/stream/us/nickelodeon.ts
 
+#EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/bb2375af2d1ff8666f2c24fbcec3c541" group-title="Kids" tvg-name="Nickelodeon",Nickelodeon
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53728
+
 #EXTINF:-1 tvg-logo="https://img.hidra.app/infantiles/teennick.png" group-title="Kids" tvg-name="Teen Nick",Teen Nick
 https://tv.futbol-tv.online/stream/us/teennick.ts
 
+#EXTINF:-1 tvg-logo="https://img.hidra.app/infantiles/teennick.png" group-title="Kids" tvg-name="Teen Nick",Teen Nick
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53312
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/ambc9le.png" group-title="Kids", PBS Kids
 https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
@@ -3176,6 +3193,9 @@ http://livetv.akr4m.com:8080/bdtv/restrem/51.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/9kkTKjFS/di2.png" group-title="Documentary" tvg-name="Discovery Bangla",Discovery
 http://103.89.248.130:8082/DISCOVERY-BANGLA/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9kkTKjFS/di2.png" group-title="Documentary" tvg-name="Discovery Bangla",Discovery
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53876
+
 #EXTINF:-1 tvg-id="nat-geo-wild" tvg-logo="https://iptvx.one/picons/nat-geo-wild.png" group-title="Documentary" tvg-name="Nat Geo Wild HD",Nat Geo Wild
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373325.m3u8
 
@@ -3187,6 +3207,9 @@ http://tv.cloudcdn.me:80/live.ts?channelId=177&uid=10016&deviceMac=00:1A:79:20:6
 
 #EXTINF:-1 tvg-id="nat-geo-wild" tvg-logo="https://iptvx.one/picons/nat-geo-wild.png" group-title="Documentary" tvg-name="Nat Geo Wild HD",Nat Geo Wild
 http://103.89.248.130:8082/nat-geo-wild/index.m3u8
+
+#EXTINF:-1 tvg-id="nat-geo-wild" tvg-logo="https://iptvx.one/picons/nat-geo-wild.png" group-title="Documentary" tvg-name="Nat Geo Wild HD",Nat Geo Wild
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53363
 
 
 EXTINF:-1 tvg-logo="https://i.ibb.co.com/v4Vs7JJ6/ns.webp" group-title="Documentary" tvg-name="National Geography",National Geography
@@ -3206,6 +3229,9 @@ https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=90229
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/v4Vs7JJ6/ns.webp" group-title="Documentary" tvg-name="National Geography",National Geography
 http://103.89.248.130:8082/National-geo-graphy-bangla/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/v4Vs7JJ6/ns.webp" group-title="Documentary" tvg-name="National Geography",National Geography
+http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53724
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/RGJzTtVG/unnamed.png" group-title="Documentary" tvg-name="Wild Earth",Wild Earth
 https://wildearth-plex.amagi.tv/master.m3u8
