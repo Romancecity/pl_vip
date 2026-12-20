@@ -1244,6 +1244,9 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/in
 https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/KcCFP6yY/hhh.webp" group-title="Hindi Movies" tvg-name="MBC BOLLYWOOD",MBC BOLLYWOOD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=368892&extension=ts&play_token=ioNXN5m4B2
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KcCFP6yY/hhh.webp" group-title="Hindi Movies" tvg-name="MBC BOLLYWOOD",MBC BOLLYWOOD
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/KcCFP6yY/hhh.webp" group-title="Hindi Movies" tvg-name="MBC BOLLYWOOD",MBC BOLLYWOOD
@@ -2572,6 +2575,51 @@ http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=13135
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK BEIN SPORTS/BEIN SPORTS 2.png" group-title="SPORTS", BEIN SPORTS 2 EN HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=1313534&extension=ts&play_token=Nrvu52Lljg
 
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports", BEIN SPORTS 1 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=941417&extension=ts&play_token=FOyYpLTrK1
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports", BEIN SPORTS 1 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=941417&extension=ts&play_token=PUC4pWsrWV
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports", BEIN SPORTS 1 FR FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941417&extension=ts&play_token=R54zC5rRc7
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports", BEIN SPORTS 1 FR FHD
+http://pro.true4k.xyz:80/play/live.php?mac=00:1A:79:CE:10:96&stream=220942&extension=ts&play_token=VLX0ZgKmKf&sn2=
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 1 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports", BEIN SPORTS 1 FR FHD
+http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/6431
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=941420&extension=ts&play_token=ay6ZOt33WO
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=941420&extension=ts&play_token=iH196CxcPJ
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941421&extension=ts&play_token=HwaT6DflnF
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://pro.true4k.xyz:80/play/live.php?mac=00:1A:79:CE:10:96&stream=220941&extension=ts&play_token=bJzSlkKvxi&sn2=
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/6430
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 3 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 3.png" group-title="Sports", BEIN SPORTS 3 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=941423&extension=ts&play_token=mP5mhrMKBJ
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=941423&extension=ts&play_token=L6LhgwRhjp
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941423&extension=ts&play_token=yLkYaD5Nc7
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://pro.true4k.xyz:80/play/live.php?mac=00:1A:79:CE:10:96&stream=220940&extension=ts&play_token=xBHWcRKCKK&sn2=
+
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/6429
+
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 1.png" group-title="SPORTS", DAZN 1 HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959374&extension=ts&play_token=BP8t808ntd
 
@@ -3186,7 +3234,7 @@ https://ts-tv-2.pages.dev/api/channel/darktv_325/live.m3u8
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54904
 
 #EXTINF:-1 tvg-id="WWE" tvg-name="WWE" tvg-logo="https://i.ibb.co.com/fV8CWk3v/WWE-Network-logo.jpg" group-title="Sports",WWE
-
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=672389&extension=ts&play_token=4isHgXTPXs
 
 #EXTINF:-1 tvg-id="WWE" tvg-name="WWE" tvg-logo="https://i.ibb.co.com/fV8CWk3v/WWE-Network-logo.jpg" group-title="Sports",WWE
 
@@ -3202,15 +3250,6 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/54904
 
 #EXTINF:-1 tvg-id="WWE" tvg-name="WWE" tvg-logo="https://i.ibb.co.com/fV8CWk3v/WWE-Network-logo.jpg" group-title="Sports",WWE
 https://epg.provider.plex.tv/library/parts/697140a85d851f5e69414688-606605549dbfca002d2ae873/?X-Plex-Token=JnTuLf2Ym8SeKXpi-cXc
-
-#EXTINF:-1 tvg-id="beIN Sports 1 Indonesia" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 1.png" group-title="Sports", BEIN SPORTS 1 AQ FHD
-
-
-#EXTINF:-1 tvg-id="beIN Sports 2 Indonesia" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 AQ FHD
-
-
-#EXTINF:-1 tvg-id="beIN Sports 3 Indonesia" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 3.png" group-title="Sports", BEIN SPORTS 3 AQ FHD
-
 
 #EXTINF:-1 tvg-chno="56" tvg-id="ESPN.HD.us2" tvg-name="ESPN" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10179_dark_360w_270h.png" group-title="Sports",ESPN
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53403
