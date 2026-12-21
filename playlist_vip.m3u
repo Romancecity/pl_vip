@@ -2344,7 +2344,8 @@ http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/206/index.m3u8?wmsAuthSign=c2Vy
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
 http://185.57.68.33/110/index.m3u8
 
-
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/CpfVC7xc/images.png" tvg-name="DAZN LaLiga HD",DAZN LaLiga HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587365&extension=ts&play_token=ZVWEYcDpbC
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/CpfVC7xc/images.png" tvg-name="DAZN LaLiga HD",DAZN LaLiga HD
 https://tinyurl.com/4tfv9tup/31856/index.m3u8
@@ -2369,6 +2370,9 @@ https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/h
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" tvg-name="M+ LaLiga HD",M+ LaLiga HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=827985&extension=ts&play_token=v9pWIQWN3F
+
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" tvg-name="M+ LaLiga HD",M+ LaLiga HD
+http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587357&extension=ts&play_token=aWZNk8ZGUF
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/7dd0RGhB/images-1.png" tvg-name="M+ LaLiga HD",M+ LaLiga HD
 http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/31853/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
@@ -2483,15 +2487,6 @@ http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1104862
 
 #EXTINF:-1 tvg-name="┃UK┃ SKY SPORTS MAIN EVENT FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MAIN EVENT.png" group-title="SPORTS" , SKY SPORTS MAIN EVENT FHD
 http://rabs.cc:80/exprNC05/afh1mC3/10163
-
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS+.png" group-title="SPORTS", SKY SPORTS+ FHD
-http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=870313&extension=ts&play_token=rdWNcpdRZK
-
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS+.png" group-title="SPORTS", SKY SPORTS+ FHD
-http://rabs.cc:80/exprNC05/afh1mC3/668
-
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS+.png" group-title="SPORTS", SKY SPORTS+ FHD
-http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=870313&extension=ts&play_token=yQir9gC2AU
 
 #EXTINF:-1 tvg-name="┃UK┃ SKY SPORTS MIX HEVC FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/SKY SPORTS MIX.png" group-title="SPORTS" , SKY SPORTS MIX FHD
 https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8?s=0IPFuH3ITcZpvnrqHhYw0A&e=2075285628&scheme=https|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
@@ -2665,15 +2660,26 @@ http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959385&ext
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 1 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237593&extension=ts&play_token=AQrD33DOwt
 
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 1 NL HD
+http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090600
+
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 2 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237594&extension=ts&play_token=1FUSS5WY8V
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 2 NL HD
+http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090599
 
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 3 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237595&extension=ts&play_token=DWifsvzyol
 
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 3 NL HD
+http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090598
+
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 4 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237596&extension=ts&play_token=GBHRS4zTJ3
 
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 4 NL HD
+http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090597
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hGFgJ9Qm/20260918-110842.png" group-title="Sports" tvg-name="Star Sports 1",Star Sports 1
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSports1.m3u8
@@ -3102,6 +3108,9 @@ https://drk6xq0vhn.gpcdn.net/live/ten_5_hd_720/index.m3u8
 https://stream.ottplus.live/live/ten_5_hd_abr/live/ten_5_hd_720/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1thtZkr7/20260917-182334.png" group-title="Sports" tvg-name="PTV Sports",PTV Sports
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=373120&extension=ts&play_token=0Q94g4k7EG
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1thtZkr7/20260917-182334.png" group-title="Sports" tvg-name="PTV Sports",PTV Sports
 https://live.incableinternet.com/ptv-sports/720p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1thtZkr7/20260917-182334.png" group-title="Sports" tvg-name="PTV Sports",PTV Sports
@@ -3163,6 +3172,9 @@ https://s1.itcnbd.live/PTV-Sports/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1thtZkr7/20260917-182334.png" group-title="Sports" tvg-name="PTV Sports",PTV Sports
 http://103.89.248.130:8082/PTV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0Npv7bpg/20260918-111738.png" group-title="Sports" tvg-name="A Sports",A Sports
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=911321&extension=ts&play_token=QjYbSBpbgq
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0Npv7bpg/20260918-111738.png" group-title="Sports" tvg-name="A Sports",A Sports
 https://live.msnetworks.net/a-sports/master.m3u8
