@@ -2024,15 +2024,61 @@ https://d2esfk1pb9cdob.cloudfront.net/master.m3u8
 
  ─────────── Movies ───────────
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HpCK8PZ4/img-014.png" group-title="Movies" tvg-name="Rakuten TV Action Movies",Action Movies
-https://action-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/8e7f1d8c-5ba7-4dde-9834-b058e17f6bfe/4.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HpCK8PZ4/img-014.png" group-title="Movies" tvg-name="Rakuten TV Action Movies",Action Movies
-https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8
 
 
-#EXTINF:-1 group-title="Movies" tvg-logo="https://raw.githubusercontent.com/Kamidake/MyTV/refs/heads/main/local/LotusMacau.png" tvg-id="LOTUS",LOTUS HD
-https://s3.itcnbd.live/server-12/stream/OTE.m3u8
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies", BE MOVIES PREMIER 1 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=369003&extension=ts&play_token=bquQvqqeUv
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies", BE MOVIES PREMIER 1 HD
+http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/12761.ts
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies", BE MOVIES PREMIER 1 HD
+http://pro.business-cloud-neo.com:80/play/live.php?mac=00:1A:79:00:A6:06&stream=268840&extension=ts&play_token=vydSrlDbBc&sn2=
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies", BE MOVIES PREMIER 1 HD
+http://sa.xurvani.cfd:80/564500400/3839746022/40773
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11506.jpg?47971" group-title="Movies", BE MOVIES PREMIER 1 HD
+http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/71221
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies", BE MOVIES ACTION 2 HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=369002&extension=ts&play_token=Wfvf6xYi4M
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies", BE MOVIES ACTION 2 HD
+http://ntr.paixif.com/live/3IZXQ6YC25/Z847VZAF/12760.ts
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies", BE MOVIES ACTION 2 HD
+http://pro.business-cloud-neo.com:80/play/live.php?mac=00:1A:79:00:A6:06&stream=268839&extension=ts&play_token=QCUIccTRMc&sn2=
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies", BE MOVIES ACTION 2 HD
+http://sa.xurvani.cfd:80/564500400/3839746022/35030
+
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/531.png?66704" group-title="Movies", BE MOVIES ACTION 2 HD
+http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/71222
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/SKYCINEMAHD.png" group-title="Movies", SK CINEMA PREMIER HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=823805&extension=ts&play_token=aLfTF5Xt1i
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/SKYCINEMAHD.png" group-title="Movies", SK CINEMA PREMIER HD
+http://rabs.cc:80/exprNC05/afh1mC3/1694
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/SKYCINEMAHD.png" group-title="Movies", SK CINEMA ACTION HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=823803&extension=ts&play_token=0ZjVQEZCQS
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/SKYCINEMAHD.png" group-title="Movies", SK CINEMA ACTION HD
+http://rabs.cc:80/exprNC05/afh1mC3/1164
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/SKYCINEMATHRILLER.png" group-title="Movies", SK CINEMA THRILLER HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=823802&extension=ts&play_token=NQvT0RYOmN
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/SKYCINEMATHRILLER.png" group-title="Movies", SK CINEMA THRILLER HD
+http://rabs.cc:80/exprNC05/afh1mC3/2218
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/SKYATLANTIC.png" group-title="Movies", SK ATLANTIC HD
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=823793&extension=ts&play_token=HMQUSNRCan
+
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/SKYATLANTIC.png" group-title="Movies", SK ATLANTIC HD
+http://rabs.cc:80/exprNC05/afh1mC3/1209
 
 #EXTINF:-1 tvg-id="BEST ACTION TV" tvg-chno="1422" tvg-name="Best Action TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/BST-1737589548317.jpg" group-title="Movies",Best Action Movies
 https://streams2.sofast.tv/ptnr-Khabriya/title-BEST_ACTION_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/46d81239-7803-45e2-9341-99ca0226fb62/manifest.m3u8
