@@ -1744,6 +1744,9 @@ http://livetv.akr4m.com:8080/bdtv/restrem/63.m3u8
 #EXTINF:-1 tvg-logo="https://akamaividz2.zee5.com/image/upload/resources/0-9-zeecinemahd/list/09zeecinemahdzeecinemahd.jpg" group-title="Hindi Movies" tvg-name="Zee Cinema HD",Zee Cinema
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/NGCHD/default/NGCHD.m3u8
 
+#EXTINF:-1 tvg-id="20617" tvg-name="ZEE ZEST HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/HINDI INDIA/ZEE ZEST.png" group-title="Hindi",ZEE ZEST HD
+https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/1433161.m3u8
+
 #EXTINF:-1 tvg-id="0-9-9z51072892" tvg-name="zeedilse" tvg-logo="https://i.ibb.co.com/Sw5x31pQ/zd.jpg" group-title="Hindi",zee Dilse
 
 
@@ -2215,9 +2218,6 @@ http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19146/index.m3u8
 #EXTINF:-1 tvg-id="null" tvg-name="Fox Sports 501 HD" tvg-logo="http://vplay.site:2052/images/Ge08vpI2Z44hU23OXCO499I2JA3aJqlk0LCMuP7ej3JNowCQnT4QN2qvQsllKTpx.png" group-title="SPORTS",Fox Sports 501 HD
 http://starhub.pro/live/Ija123/Ija123/1856.ts
 
-#EXTINF:-1 tvg-id="20617" tvg-name="ZEE ZEST HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/INDIA/HINDI INDIA/ZEE ZEST.png" group-title="SPORTS",ZEE ZEST HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/1433161.m3u8
-
 #EXTINF:-1 tvg-name="056. Ten Sports" tvg-logo="https://i.postimg.cc/Gp0rBkTj/20260918-111219.png" group-title="SPORTS",Ten Sports HD
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/ASIA-TV/373119.m3u8
 
@@ -2420,6 +2420,9 @@ http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=827989&ext
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=1312724&extension=ts&play_token=qWoefqkJ7J
 
 #EXTINF:-1 tvg-chno="75.10" channel-id="LaLiga TV Hypermotion HD" tvg-name="LaLiga TV Hypermotion HD"  tvg-logo="https://i.ibb.co.com/fzbfbtGB/La-Liga-TV-Hypermotion.png" group-title="Sports", LaLiga TV Hypermotion HD 🇪🇸
+http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=587349&extension=ts&play_token=HSGJBjVRaa
+
+#EXTINF:-1 tvg-chno="75.10" channel-id="LaLiga TV Hypermotion HD" tvg-name="LaLiga TV Hypermotion HD"  tvg-logo="https://i.ibb.co.com/fzbfbtGB/La-Liga-TV-Hypermotion.png" group-title="Sports", LaLiga TV Hypermotion HD 🇪🇸
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/LALIGA/587349.m3u8
 
 #EXTINF:-1 tvg-chno="75.10" channel-id="LaLiga TV Hypermotion HD" tvg-name="LaLiga TV Hypermotion HD"  tvg-logo="https://i.ibb.co.com/fzbfbtGB/La-Liga-TV-Hypermotion.png" group-title="Sports", LaLiga TV Hypermotion HD 🇪🇸
@@ -2603,16 +2606,16 @@ http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/6430
 #EXTINF:-1 tvg-id="BEIN SPORTS 3 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 3.png" group-title="Sports", BEIN SPORTS 3 FR FHD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=941423&extension=ts&play_token=mP5mhrMKBJ
 
-#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 3 FR FHD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=941423&extension=ts&play_token=L6LhgwRhjp
 
-#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 3 FR FHD
 http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=941423&extension=ts&play_token=yLkYaD5Nc7
 
-#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 3 FR FHD
 http://pro.true4k.xyz:80/play/live.php?mac=00:1A:79:CE:10:96&stream=220940&extension=ts&play_token=xBHWcRKCKK&sn2=
 
-#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 2 FR FHD
+#EXTINF:-1 tvg-id="BEIN SPORTS 2 FR" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR BEIN SPORTS/BEIN SPORTS 2.png" group-title="Sports", BEIN SPORTS 3 FR FHD
 http://link4king.xyz:8080/NsIbRaCHiD@2026/puksMLBPBxNo4LR/6429
 
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 1.png" group-title="SPORTS", DAZN 1 HD
@@ -2657,29 +2660,37 @@ http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959384&ext
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 3.png" group-title="SPORTS", DAZN 3 HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959385&extension=ts&play_token=NCimfb1geS
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 1 NL HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yD44hk54/espn.png" group-title="SPORTS", ESPN NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237593&extension=ts&play_token=AQrD33DOwt
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 1 NL HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yD44hk54/espn.png" group-title="SPORTS", ESPN NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090600
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 2 NL HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0zRRGb3g/espn2.png" group-title="SPORTS", ESPN 2 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237594&extension=ts&play_token=1FUSS5WY8V
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 2 NL HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0zRRGb3g/espn2.png" group-title="SPORTS", ESPN 2 NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090599
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 3 NL HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/68JJVyPk/espn3.png" group-title="SPORTS", ESPN 3 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237595&extension=ts&play_token=DWifsvzyol
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 3 NL HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/68JJVyPk/espn3.png" group-title="SPORTS", ESPN 3 NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090598
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 4 NL HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/k233NBHk/espn4.png" group-title="SPORTS", ESPN 4 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237596&extension=ts&play_token=GBHRS4zTJ3
 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/NEDERLAND/ESPNHD.png" group-title="SPORTS", ESPN 4 NL HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/k233NBHk/espn4.png" group-title="SPORTS", ESPN 4 NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090597
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Mn220vLN/espn5.png" group-title="SPORTS", ESPN 5 NL HD
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/NKqq85nN/espn6.png" group-title="SPORTS", ESPN 6 NL HD
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/w18857rr/espn7.png" group-title="SPORTS", ESPN 7 NL HD
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/K4j2mXLP/espnpremium.png" group-title="SPORTS", ESPN PREMIUM
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hGFgJ9Qm/20260918-110842.png" group-title="Sports" tvg-name="Star Sports 1",Star Sports 1
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-StarSports1.m3u8
