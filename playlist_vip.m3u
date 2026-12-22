@@ -2616,28 +2616,40 @@ http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959384&ext
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/PORTUGALIA/DAZN/DAZN 3.png" group-title="SPORTS", DAZN 3 HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:1D:01:1B&stream=959385&extension=ts&play_token=NCimfb1geS
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yD44hk54/espn.png" group-title="SPORTS", ESPN NL HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/d2pY1ks/espn.png" group-title="SPORTS", ESPN NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237593&extension=ts&play_token=AQrD33DOwt
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yD44hk54/espn.png" group-title="SPORTS", ESPN NL HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/d2pY1ks/espn.png" group-title="SPORTS", ESPN NL HD
+http://pro.business-cloud-neo.com:80/play/live.php?mac=00:1A:79:7E:96:2F&stream=294428&extension=ts&play_token=s8hjBlJr4V&sn2=
+
+#EXTINF:-1 tvg-logo="hhttps://i.ibb.co/d2pY1ks/espn.png" group-title="SPORTS", ESPN NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090600
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0zRRGb3g/espn2.png" group-title="SPORTS", ESPN 2 NL HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/c6q6PRW/espn2.png" group-title="SPORTS", ESPN 2 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237594&extension=ts&play_token=1FUSS5WY8V
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0zRRGb3g/espn2.png" group-title="SPORTS", ESPN 2 NL HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/c6q6PRW/espn2.png" group-title="SPORTS", ESPN 2 NL HD
+http://pro.business-cloud-neo.com:80/play/live.php?mac=00:1A:79:7E:96:2F&stream=294426&extension=ts&play_token=rBQpemF7ti&sn2=
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/c6q6PRW/espn2.png" group-title="SPORTS", ESPN 2 NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090599
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/68JJVyPk/espn3.png" group-title="SPORTS", ESPN 3 NL HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Rpcjgjh/espn3.png" group-title="SPORTS", ESPN 3 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237595&extension=ts&play_token=DWifsvzyol
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/68JJVyPk/espn3.png" group-title="SPORTS", ESPN 3 NL HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Rpcjgjh/espn3.png" group-title="SPORTS", ESPN 3 NL HD
+http://pro.business-cloud-neo.com:80/play/live.php?mac=00:1A:79:7E:96:2F&stream=294424&extension=ts&play_token=0EC61jp70p&sn2=
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Rpcjgjh/espn3.png" group-title="SPORTS", ESPN 3 NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090598
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/k233NBHk/espn4.png" group-title="SPORTS", ESPN 4 NL HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yqsXqZ5/espn4.png" group-title="SPORTS", ESPN 4 NL HD
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:B6:29:EB&stream=237596&extension=ts&play_token=GBHRS4zTJ3
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/k233NBHk/espn4.png" group-title="SPORTS", ESPN 4 NL HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yqsXqZ5/espn4.png" group-title="SPORTS", ESPN 4 NL HD
+http://pro.business-cloud-neo.com:80/play/live.php?mac=00:1A:79:7E:96:2F&stream=294422&extension=ts&play_token=J6LUBm1Cyn&sn2=
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yqsXqZ5/espn4.png" group-title="SPORTS", ESPN 4 NL HD
 http://ibo.club-xc.com:8080/z3ccjQRC/pPqD2Djf/1090597
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Mn220vLN/espn5.png" group-title="SPORTS", ESPN 5 NL HD
