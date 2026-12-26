@@ -2315,7 +2315,7 @@ http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19146/index.m3u8
 #EXTINF:-1 tvg-id="null" tvg-name="Fox Sports 501 HD" tvg-logo="http://vplay.site:2052/images/Ge08vpI2Z44hU23OXCO499I2JA3aJqlk0LCMuP7ej3JNowCQnT4QN2qvQsllKTpx.png" group-title="SPORTS",Fox Sports 501 HD
 http://starhub.pro/live/Ija123/Ija123/1856.ts
 
-#EXTINF:-1 tvg-id="23629" tvg-name="GEO SUPER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="SPORTS",GEO SUPER HD
+#EXTINF:-1 tvg-id="23629" tvg-name="GEO SUPER HD" tvg-logo="https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/manual_logos/GEO_SUPER.png" group-title="SPORTS",GEO SUPER HD
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809399.m3u8
 
 #EXTINF:-1 tvg-name="056. Ten Sports" tvg-logo="https://i.postimg.cc/Gp0rBkTj/20260918-111219.png" group-title="SPORTS",Ten Sports HD
