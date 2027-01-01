@@ -148,14 +148,14 @@ https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chu
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=91
 
 
+#EXTINF:-1 tvg-id="134000" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png" group-title="Bangla" tvg-name="Deepto TV HD",Deepto TV HD
+https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
+
 #EXTINF:-1 tvg-id="185000" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png" group-title="Bangla" tvg-name="DBC News HD",DBC News HD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=29197
 
 #EXTINF:-1 tvg-id="185000" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png" group-title="Bangla" tvg-name="DBC News HD",DBC News HD
 http://103.89.248.130:8082/DBC-NEWS/index.m3u8
-
-#EXTINF:-1 tvg-id="134000" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png" group-title="Bangla" tvg-name="Deepto TV HD",Deepto TV HD
-https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
 
 #EXTINF:-1 tvg-id="134000" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png" group-title="Bangla" tvg-name="Deepto TV HD",Deepto TV HD
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=90232
@@ -2094,94 +2094,43 @@ https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/UN
 https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/SS-Unite8S2.m3u8
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
+http://tv.ttk.mx:9114
+
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
 https://tinyurl.com/4tfv9tup/222/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
+http://ru1.plist.link:3355/RNaoWLSkV5b0061/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wwx34cKsOXsrsJTzh6_feL-jkddK1K1J9_KFTGTbqD6.zmeich
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
 http://ysift55.xyz:80//live/Papis0605/4ZVG7R5/907127.ts
 
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
-http://54fytrui.dienalt.org/iptv/LQ6QKXZBKK7RNM/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
-http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
-http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
-http://315e5a5d.ottrast.com/iptv/MM4E93NGF5LADZ/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
-http://stream.mcquack.net/130/index.m3u8
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/zTttGxq7/20240608022814012865-94.png" tvg-name="Маtch 1 HD",Маtch 1 HD
-http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/222/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
+http://tv.ttk.mx:9115
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
 https://tinyurl.com/4tfv9tup/211/index.m3u8
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
+http://ru1.plist.link:3355/RNaoWLSkV5b7062/index.m3u8?token=ktSlluyLH7abBHsNCf4k15JQaR68JpWhpAIbLyJcTGQ8x_eXWSXxVZvvpMhs4-FS.zmeich
+
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
 http://ysift55.xyz:80//live/Papis0605/4ZVG7R5/907128.ts
 
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
-http://s7.merlive.am/Matchfutbol2/index.m3u8
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
-http://54fytrui.dienalt.org/iptv/LQ6QKXZBKK7RNM/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
-http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
-http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
-http://315e5a5d.ottrast.com/iptv/3KZ2W9GEEY49ZV/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
-http://stream.mcquack.net/142/index.m3u8
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/1Y6wGcWs/olz.png" tvg-name="Маtch 2 HD",Маtch 2 HD
-http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/530/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
+http://tv.ttk.mx:9116
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
 https://tinyurl.com/4tfv9tup/206/index.m3u8
+
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
+http://ru1.plist.link:3355/RNaoWLSkV5b1063/index.m3u8?token=ktSlluyLH7abBHsNCf4k1-omsBiE-Y7VGeB7HuLdaujvc0iI9RMGqaXhd3jrfYnN.zmeich
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
 http://176.100.46.245:90/matchfootball3/index.m3u8
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
 http://ysift55.xyz:80//live/Papis0605/4ZVG7R5/907129.ts
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/206/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
-http://54fytrui.dienalt.org/iptv/LQ6QKXZBKK7RNM/206/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
-http://f31d0b76.edemist.com/iptv/F5GDYXTUM2QBV3/206/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
-http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/206/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
-http://315e5a5d.ottrast.com/iptv/3KZ2W9GEEY49ZV/206/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
-http://stream.mcquack.net/185/index.m3u8
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
-http://raiser.rostelekom.xyz/iptv/7D4RLFDF5DDPLG/206/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/6RTp3Lx3/Match-Futbol-3-Stacked.jpg" tvg-name="Маtch 3 HD",Маtch 3 HD
-http://185.57.68.33/110/index.m3u8
 
 #EXTINF:-1 group-title="SPORTS" tvg-logo="https://i.ibb.co.com/CpfVC7xc/images.png" tvg-name="DAZN LaLiga HD",DAZN LaLiga HD
 http://restream.oled-ott.net:80/play/live.php?mac=00:1A:79:BF:DF:38&stream=587365&extension=ts&play_token=ZVWEYcDpbC
